@@ -1,6 +1,10 @@
 # Sakura · 樱花 — Komari 监控主题
 
 <p align="center">
+  <img src="https://img.cnmbyd.xyz/sakura-preview.jpg" alt="Sakura Theme Preview" width="100%" />
+</p>
+
+<p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-AGPL--3.0-blue?style=flat-square" alt="AGPL-3.0 License" /></a>
   <a href="https://github.com/komari-monitor/komari"><img src="https://img.shields.io/badge/Komari-Theme-0a0e14?style=flat-square" alt="Komari Theme" /></a>
 </p>
