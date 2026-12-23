@@ -1,7 +1,7 @@
 (function(){
   var KEY='tz.sakura';
   var on=true;
-  try{on=localStorage.getItem(KEY)!=='0'}catch(e){}
+  try{on=localStorage.getItem(KEY)==='1'}catch(e){}
   var cv=document.createElement('canvas');
   cv.id='tz-sakura';
   cv.style.cssText='position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:60';
