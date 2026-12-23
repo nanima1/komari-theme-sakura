@@ -1,7 +1,6 @@
 (function(){
   var KEY='tz.sakura';
   var on=true;
-  try{on=localStorage.getItem(KEY)==='1'}catch(e){}
   var cv=document.createElement('canvas');
   cv.id='tz-sakura';
   cv.style.cssText='position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:60';
@@ -55,19 +54,4 @@
     requestAnimationFrame(draw);
   }
   requestAnimationFrame(draw);
-  function addBtn(){
-    if(document.getElementById('tz-sakura-btn'))return;
-    var els=document.querySelectorAll('button,a,div,span'),target=null;
-    els.forEach(function(e){if((e.textContent||'').trim()==='天气')target=e});
-    if(!target)return;
-    var btn=document.createElement('button');
-    btn.id='tz-sakura-btn';
-    btn.textContent='🌸 樱花';
-    btn.style.cssText='position:fixed;right:18px;bottom:76px;z-index:70;background:rgba(20,22,42,.55);color:#ffd7e8;border:1px solid rgba(255,183,213,.6);border-radius:999px;padding:6px 14px;margin:0 4px;cursor:pointer;font-size:13px;backdrop-filter:blur(10px)';
-    btn.style.opacity=on?'1':'.45';
-    btn.title='樱花瓣动画开关';
-    btn.addEventListener('click',function(ev){ev.preventDefault();ev.stopPropagation();on=!on;try{localStorage.setItem(KEY,on?'1':'0')}catch(e){}btn.style.opacity=on?'1':'.45'});
-    document.body.appendChild(btn);
-  }
-  addBtn();new MutationObserver(addBtn).observe(document.body,{childList:true,subtree:true});setInterval(addBtn,2000);
 })();

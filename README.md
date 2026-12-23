@@ -81,7 +81,7 @@ npm run dev     # 本地开发预览
 npm run build   # 构建主题包
 ```
 
-樱花瓣动画位于 `public/sakura.js`，可单独调整花瓣数量、下落速度与开关按钮样式。
+樱花瓣动画位于 `public/sakura.js`，可单独调整花瓣数量与下落速度。
 
 ---
 
