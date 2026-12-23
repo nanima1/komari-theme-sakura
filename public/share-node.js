@@ -38,5 +38,5 @@
       if(tries>30)clearInterval(iv);
     },500);
   }
-  load().then(function(){openShared();fetch('/api/me').then(function(r){if(r.ok){addBtns();new MutationObserver(addBtns).observe(document.body,{childList:true,subtree:true});setInterval(addBtns,3000)}}).catch(function(){})});
+  load().then(function(){openShared();fetch('/api/me').then(function(r){return r.json()}).then(function(d){if(d&&d.logged_in){addBtns();new MutationObserver(addBtns).observe(document.body,{childList:true,subtree:true});setInterval(addBtns,3000)}}).catch(function(){})});
 })();
