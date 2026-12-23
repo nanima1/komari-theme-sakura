@@ -46,8 +46,8 @@ const footer = h(
   h(
     "a",
     {
-      href: import.meta.env.DEV ? "https://github.com/Dokoyamo-Lisa/Meridian" : import.meta.env.BASE_URL + "source.zip",
-      ...(import.meta.env.DEV ? { target: "_blank", rel: "noopener noreferrer" } : {}),
+      href: "https://github.com/nanima1/komari-theme-sakura",
+      target: "_blank", rel: "noopener noreferrer",
     },
     "Source (AGPL-3.0)",
   ),
